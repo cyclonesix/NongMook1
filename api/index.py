@@ -133,7 +133,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enterprise Inventory Management - ระบบบริหารจัดการสต็อก</title>
+    <title>คลังเก็บของน้องมุก - ระบบบริหารจัดการสต็อก</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -152,7 +152,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                         <i class="fa-solid fa-boxes-stacked text-xl"></i>
                     </div>
                     <div>
-                        <div class="font-bold text-lg leading-tight tracking-wide">SMUK STOCK PRO</div>
+                        <div class="font-bold text-lg leading-tight tracking-wide">คลังเก็บของน้องมุก</div>
                         <div class="text-xs text-slate-400 font-normal">ระบบสต็อกสินค้า + สแกนบาร์โค้ด & Export Excel</div>
                     </div>
                 </div>
@@ -190,7 +190,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
         <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">
             <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
-                <span class="text-xs font-semibold uppercase text-slate-500">จำนวน SKU</span>
+                <span class="text-xs font-semibold uppercase text-slate-500">จำนวนสินค้า</span>
                 <div class="text-2xl font-bold text-slate-900 mt-2">{{ stats.total_sku }} <span class="text-xs font-normal text-slate-500">รายการ</span></div>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
@@ -920,7 +920,7 @@ def add_category():
             flash(f"⚠️ หมวดหมู่นี้มีอยู่ในระบบแล้ว ({str(e)})")
     return redirect(url_for("index"))
 
-# ================= NEW FEATURES: EXPORT TO EXCEL (CSV WITH BOM) =================
+# ================= EXPORT TO EXCEL (CSV WITH BOM) =================
 
 @app.route("/export_items_csv")
 def export_items_csv():
